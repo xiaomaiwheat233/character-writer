@@ -1,0 +1,15 @@
+.address-section{border:1px solid var(--border);border-radius:9px;background:var(--surface-soft);padding:13px 14px;margin:0 0 16px}
+.address-section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:11px}
+.address-section-heading strong{font-size:12px}
+.address-section-heading span{font-size:10px;color:var(--muted)}
+.address-list{display:grid;gap:8px}
+.address-list .field{margin:0}
+.address-extra{display:flex;align-items:flex-end;gap:8px}
+.address-extra .field{flex:1}
+.address-extra .icon-btn{height:36px;width:36px;flex:none;color:var(--muted)}
+.address-extra .icon-btn:hover{color:#b86a63;background:var(--surface)}
+.add-address{margin-top:12px}
+.character-modal .modal-actions{position:sticky;bottom:-25px;background:var(--surface);padding:13px 0 2px;margin-top:8px;box-shadow:0 -9px 16px var(--surface);z-index:1}
+.character-fields>span{min-width:0}
+.character-fields strong{display:inline-block;max-width:150px;vertical-align:bottom;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:700px){.address-section-heading{display:block}.address-section-heading span{display:block;margin-top:4px}}
